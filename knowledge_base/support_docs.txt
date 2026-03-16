@@ -1,0 +1,14 @@
+Password Reset:
+To reset your password go to account settings and click reset password.
+
+Account Login:
+If you cannot login check your username and password.
+
+Account Help:
+Contact customer support if your account is locked.
+
+Subscription Cancel:
+To cancel subscription go to billing settings.
+
+Payment Issue:
+Check your payment method and billing address.
